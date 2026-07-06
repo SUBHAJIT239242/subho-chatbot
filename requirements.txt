@@ -1,0 +1,10 @@
+streamlit
+pandas
+wikipedia
+plotly
+groq
+PyPDF2
+python-docx
+duckduckgo_search
+gTTS
+audio-recorder-streamlit
